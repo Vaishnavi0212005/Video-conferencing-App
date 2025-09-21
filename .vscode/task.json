@@ -1,0 +1,20 @@
+{
+  "label": "start-backend",
+  "type": "shell",
+  "command": "node server.js",
+  "options": {
+    "cwd": "${workspaceFolder}/backend"
+  },
+  "isBackground": true,
+  "problemMatcher": {
+    "owner": "custom",
+    "pattern": {
+      "regexp": "."
+    },
+    "background": {
+      "activeOnStart": true,
+      "beginsPattern": ".",
+      "endsPattern": "listening"
+    }
+  }
+}
